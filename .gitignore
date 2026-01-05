@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Training outputs
+models/*.pkl
+training_plots/*.png
+training_plots/*.jpg
+
+# Keep directory structure
+!models/.gitkeep
+!training_plots/.gitkeep
+
+# Jupyter
+*.ipynb_checkpoints/
